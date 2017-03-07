@@ -1,1 +1,1 @@
-Welcome to the An-Introduction-To-Applied-Bioinformatics wiki!
+This wiki contains notes related to project management.
